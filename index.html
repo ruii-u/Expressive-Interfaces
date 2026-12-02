@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Things We Keep to Remember</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+<body>
+
+    <h1>The Things We Keep to Remember</h1>
+    <p>You are moving! One small box holds your childhood memories</p>
+    <div id="memory-box">
+
+        <button id="box-lid" onclick="openBox()">
+            Childhood Memories
+            <br><br>
+
+            You are moving away from the place you once called home.
+            Inside this box are little pieces of your childhood,
+            each holding a memory of who you used to be.
+
+            <br><br>
+
+            But not everything can come with you.
+            Some things are meant to be carried in a box,
+            while others are meant to be kept in your heart.
+
+            <br><br>
+
+            What would you keep if you could not take everything with you?
+
+            <br><br>
+            Open the memory box
+        </button>
+
+        <div id="box-contents">
+
+            <p>Click on an object to take a closer look! Click again to put it back.</p>
+            <p id="view-count">Memories discovered: 0 / 7</p>
+
+            <button onclick="showPhoto()">
+                <img id="photo" src="images/photo.jpg" alt="Childhood photograph">
+                <span id="photo-text"></span>
+            </button>
+
+            <button onclick="showTicket()">
+                <img id="ticket" src="images/ticket.jpg" alt="Zoo ticket">
+                <span id="ticket-text"></span>
+            </button>
+
+            <button onclick="showToy()">
+                <img id="toy" src="images/toy.png" alt="Childhood toy">
+                <span id="toy-text"></span>
+            </button>
+
+            <button onclick="showNotebook()">
+                <img id="notebook" src="images/notebook.png" alt="Childhood notebook">
+                <span id="notebook-text"></span>
+            </button>
+
+            <button onclick="showGarden()">
+                <img id="garden" src="images/garden.png" alt="Picture of a garden">
+                <span id="garden-text"></span>
+            </button>
+
+            <button onclick="showCup()">
+                <img id="cup" src="images/cup.png" alt="Handmade clay cup">
+                <span id="cup-text"></span>
+            </button>
+
+            <p>Tap or click the drawing to uncover a hidden memory!</p>
+
+            <div id="drawing-area">
+                <p id="hidden-note">You drew this when you were 6!</p>
+
+                <button id="drawing-cover" onclick="showDrawing()">
+                    <img src="images/drawing.jpg" alt="Childhood drawing">
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <p id="memory-text"></p>
+
+    <button id="continue-button" onclick="showChoices()">
+        Continue to packing →
+    </button>
+
+    <div id="choices">
+
+        <h2>What will you take with you?</h2>
+
+        <p>Your new home has limited space.
+            You can only take four objects with you.</p>
+
+        <p>Choose carefully. Click again to change your mind.</p>
+
+        <button id="keep-photo" onclick="keepPhoto()">Photograph</button>
+        <button id="keep-ticket" onclick="keepTicket()">Zoo Ticket</button>
+        <button id="keep-toy" onclick="keepToy()">Toy</button>
+        <button id="keep-notebook" onclick="keepNotebook()">Notebook</button>
+        <button id="keep-garden" onclick="keepGarden()">Garden Picture</button>
+        <button id="keep-cup" onclick="keepCup()">Clay Cup</button>
+        <button id="keep-drawing" onclick="keepDrawing()">Childhood Drawing</button>
+
+        <p id="keep-count">Box capacity: 0 / 4</p>
+
+        <button onclick="showFarewell()">Continue →</button>
+
+    </div>
+
+    <div id="farewell">
+
+        <h2>The things you leave behind.</h2>
+
+        <p>Take one last look at the objects you are leaving behind.</p>
+
+        <div id="left-items"></div>
+
+        <p>Leaving something behind does not mean forgetting it.</p>
+
+        <button onclick="reconsider()">← Reconsider</button>
+
+        <button onclick="packBox()">
+            Say goodbye and pack my box →
+        </button>
+
+    </div>
+
+
+    <div id="ending">
+
+        <h2>Your box is packed.</h2>
+
+        <p>These are the memories you chose to take with you.</p>
+
+        <div id="packed-items"></div>
+
+        <p>You cannot take every moment with you, but the memories are still yours.</p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+<!-- Image credits: all images were generated using OpenAI ChatGPT -->
+
+
+</html>
